@@ -1,0 +1,209 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+
+        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0f172a"/>
+            <stop offset="100%" stop-color="#1e293b"/>
+        </linearGradient>
+
+        <filter id="glow">
+            <feGaussianBlur stdDeviation="5" result="blur"/>
+            <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+
+    </defs>
+
+    <!-- Fundo -->
+
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- Detalhes -->
+
+    <circle cx="1050" cy="60" r="140" fill="#334155" opacity="0.12"/>
+    <circle cx="930" cy="280" r="180" fill="#475569" opacity="0.08"/>
+
+    <!-- Texto -->
+
+    <text x="60"
+          y="95"
+          fill="#ffffff"
+          font-size="42"
+          font-family="Arial"
+          font-weight="bold">
+
+        Heitor
+    </text>
+
+    <text x="60"
+          y="135"
+          fill="#f97316"
+          font-size="22"
+          font-family="Arial">
+
+        Full Stack Developer
+    </text>
+
+    <text x="60"
+          y="180"
+          fill="#cbd5e1"
+          font-size="18"
+          font-family="Arial">
+
+        TypeScript • React • Node.js • PostgreSQL
+    </text>
+
+    <text x="60"
+          y="210"
+          fill="#94a3b8"
+          font-size="16"
+          font-family="Arial">
+
+        Creator of AgroShield and NoxaMag
+    </text>
+
+    <text x="60"
+          y="275"
+          fill="#f97316"
+          font-size="22"
+          font-family="Arial"
+          font-weight="bold">
+
+        🏀 Shoot Your Shot
+    </text>
+
+    <text x="60"
+          y="300"
+          fill="#94a3b8"
+          font-size="14"
+          font-family="Arial">
+
+        Building software one commit at a time.
+    </text>
+
+    <!-- Chão -->
+
+    <line x1="0"
+          y1="280"
+          x2="1200"
+          y2="280"
+          stroke="#334155"
+          stroke-width="2"/>
+
+    <!-- Tabela -->
+
+    <rect x="960"
+          y="40"
+          width="14"
+          height="150"
+          rx="3"
+          fill="#e2e8f0"/>
+
+    <!-- Suporte -->
+
+    <line x1="967"
+          y1="105"
+          x2="910"
+          y2="140"
+          stroke="#94a3b8"
+          stroke-width="5"/>
+
+    <!-- Aro -->
+
+    <ellipse cx="870"
+             cy="145"
+             rx="35"
+             ry="5"
+             fill="none"
+             stroke="#ef4444"
+             stroke-width="6"/>
+
+    <!-- Sombra aro -->
+
+    <ellipse cx="870"
+             cy="148"
+             rx="35"
+             ry="4"
+             fill="#7f1d1d"
+             opacity="0.4"/>
+
+    <!-- Rede -->
+
+    <g>
+
+        <path stroke="white"
+              stroke-width="2"
+              fill="none">
+
+            <animate attributeName="d"
+                     dur="3s"
+                     repeatCount="indefinite"
+                     values="
+                     M840 145 L848 195 L892 195 L900 145;
+                     M840 145 L848 195 L892 195 L900 145;
+                     M840 145 L845 215 L895 215 L900 145;
+                     M840 145 L848 195 L892 195 L900 145"
+                     keyTimes="0;0.65;0.75;1"/>
+        </path>
+
+        <line x1="848" y1="145" x2="852" y2="195" stroke="white"/>
+        <line x1="860" y1="145" x2="862" y2="195" stroke="white"/>
+        <line x1="872" y1="145" x2="872" y2="195" stroke="white"/>
+        <line x1="884" y1="145" x2="882" y2="195" stroke="white"/>
+        <line x1="896" y1="145" x2="892" y2="195" stroke="white"/>
+
+    </g>
+
+    <!-- Trajetória -->
+
+    <path d="M130 240
+             Q500 -30
+             870 140"
+
+          fill="none"
+          stroke="#f97316"
+          stroke-width="3"
+          opacity=".15"
+          stroke-dasharray="12 10">
+
+        <animate attributeName="stroke-dashoffset"
+                 values="100;0"
+                 dur="2s"
+                 repeatCount="indefinite"/>
+
+    </path>
+
+    <!-- Bola -->
+
+    <g filter="url(#glow)">
+
+        <circle r="18"
+                fill="#f97316"
+                stroke="#ea580c"
+                stroke-width="2">
+
+            <animateMotion
+                dur="3s"
+                repeatCount="indefinite"
+                path="
+                M130 240
+                Q500 -30
+                870 140
+                L870 265"/>
+
+            <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="0"
+                to="360"
+                dur="0.35s"
+                repeatCount="indefinite"/>
+
+        </circle>
+
+    </g>
+
+</svg>
