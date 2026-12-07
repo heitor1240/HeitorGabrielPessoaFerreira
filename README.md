@@ -28,21 +28,18 @@ Atualmente desenvolvo projetos voltados para:
 
 ---
 
-# 🏀 Beyond Code
+# 🏀 Além do código
 
-Quando não estou programando, provavelmente estou:
+Fora do universo da programação, também curto:
 
-- Treinando basquete
-- Assistindo NBA
-- Estudando novas tecnologias
-- Planejando novos produtos
+<div align="center">
 
-```text
-     🏀
-    ╱│╲
-   ╱ │ ╲
-  🎯 Cesta
-```
+|  |  |
+|:---:|:---:|
+| 🏀 **Basquete**<br>Treinos e desafios em quadra | 
+| 📚 **Aprendizado**<br>Explorando novas tecnologias | 💡 **Novas ideias**<br>Planejando produtos que resolvem problemas |
+
+</div>
 
 ---
 
@@ -114,17 +111,6 @@ Projeto Full Stack focado em performance, escalabilidade e experiência do usuá
 
 ---
 
-# 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=heitor1240&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heitor1240&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
 
 # 🔥 Contribution Streak
 
@@ -140,7 +126,7 @@ Projeto Full Stack focado em performance, escalabilidade e experiência do usuá
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/heitor1240/heitor1240/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/heitor1240/heitor1240/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobrinha percorrendo o gráfico de contribuições do GitHub"/>
 
 </div>
 
@@ -160,11 +146,11 @@ Projeto Full Stack focado em performance, escalabilidade e experiência do usuá
 
 <div align="center">
 
-<a href="SEU_LINKEDIN">
+<a href="https://www.linkedin.com/in/heitorpessoaferreira/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:SEUEMAIL">
+<a href="mailto:heitorg0804@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
